@@ -1,16 +1,23 @@
 ## Hi there 👋
+I’m a data science learner focused on building strong fundamentals in Python, SQL, and data analysis. I prefer real projects over hype and believe consistency beats shortcuts every time.
 
-<!--
-**nanytech123/nanytech123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔧 What I’m working on
 
-Here are some ideas to get you started:
+📊 Data analysis projects with real datasets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🐍 Improving Python & SQL skills
+
+🧠 Learning by building and breaking things
+
+
+🧰 Tools
+
+💻 Python • 🗄️ SQL • 📈 Pandas • 📊 Excel • 🧪 Jupyter • 🌱 Git/GitHub
+
+🎯 Mindset
+
+Projects > certificates • Growth > titles • Long game ⏳
+
+📫 Reach me
+
+GitHub (here) | LinkedIn
